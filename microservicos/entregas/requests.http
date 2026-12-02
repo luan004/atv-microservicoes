@@ -1,0 +1,21 @@
+POST http://localhost:3000/entregas
+Content-Type: application/json
+
+{
+  "pedido_id": "1",
+  "endereco": "Rua das Flores, 100"
+}
+
+###
+GET http://localhost:3000/entregas
+
+###
+GET http://localhost:3000/entregas/pedido/1
+
+###
+PUT http://localhost:3000/entregas/COLOQUE_O_ID/status
+Content-Type: application/json
+
+{
+  "status": "EM_TRANSITO"
+}
